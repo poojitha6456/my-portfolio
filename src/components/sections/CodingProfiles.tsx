@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Github } from 'lucide-react';
-import { codingProfiles, personalInfo } from '../../data/resumeData';
+import { codingProfiles } from '../../data/resumeData';
 import Reveal from '../common/Reveal';
 import SectionHeading from '../common/SectionHeading';
 
