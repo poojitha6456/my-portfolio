@@ -222,14 +222,15 @@ export const experience = [
       'Promoting career opportunities, hackathons, internships, and student engagement initiatives across campus.',
   },
   {
-    id: 'exp-4',
-    role: 'Participant',
-    organization: 'Viswam AI',
-    duration: 'Program Duration',
-    type: 'Training',
-    description:
-      'Gained exposure to AI fundamentals, prompt engineering, and software development workflows through hands-on learning activities.',
-  },
+  id: 'exp-4',
+  role: 'Unstop Campus Champion',
+  organization: 'Unstop',
+  duration: 'Ongoing',
+  type: 'Leadership',
+  description:
+    'Representing Unstop on campus by driving student engagement, promoting hackathons, internships, competitions, and career opportunities while building awareness of emerging industry trends and fostering a vibrant student community.',
+},
+  
 ];
 
 export const certifications = [
