@@ -29,7 +29,7 @@ export const about = {
     "I care about writing code that other people can read, learning continuously, and using technology as a lever for meaningful impact — whether that's sustainability, accessibility, or simply making someone's workflow a little easier.",
   ],
   highlights: [
-    { label: 'Current CGPA', value: '9.65', icon: 'GraduationCap' },
+    { label: 'Current CGPA', value: '9.54', icon: 'GraduationCap' },
     { label: 'Projects Built', value: '2+', icon: 'Code2' },
     { label: 'Programs & Internships', value: '4+', icon: 'Briefcase' },
     { label: 'Achievements', value: '6+', icon: 'Trophy' },
@@ -66,7 +66,7 @@ export const education = [
     institution: 'BVRIT Hyderabad College of Engineering for Women',
     degree: 'B.Tech in Computer Science and Engineering',
     duration: '2024 – Expected 2028',
-    cgpa: '9.65',
+    cgpa: '9.54',
     coursework: [
       'Data Structures & Algorithms',
       'Object-Oriented Programming',
