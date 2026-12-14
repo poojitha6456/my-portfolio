@@ -417,7 +417,7 @@ export const faqs = [
 ];
 
 export const featuredStats = [
-  { label: 'Current CGPA', value: 9.65, suffix: '', icon: 'GraduationCap' },
+  { label: 'Current CGPA', value: 9.54, suffix: '', icon: 'GraduationCap' },
   { label: 'Projects Completed', value: 2, suffix: '+', icon: 'FolderGit2' },
   { label: 'Certifications & Programs', value: 5, suffix: '+', icon: 'BadgeCheck' },
   { label: 'Hackathons Participated', value: 5, suffix: '+', icon: 'Trophy' },
